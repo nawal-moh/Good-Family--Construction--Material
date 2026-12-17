@@ -1,0 +1,190 @@
+
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EAF1F8;
+    font-family: Arial, sans-serif;
+    color: #171717;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #142B49;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* Navigation */
+nav {
+    background-color: #171717;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #91BCE8;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #D5DFEA;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #142B49;
+    font-size: 24px;
+}
+
+h3 {
+    color: #142B49;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Gallery images */
+main section img {
+    width: 300px;
+    height: 220px;
+    border-radius: 10px;
+    border: 2px solid #D5E0EC;
+}
+
+/* Links */
+a {
+    color: #142B49;
+}
+
+a:hover {
+    color: #5686B8;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #142B49;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #D5DFEA;
+}
+
+tr:nth-child(even) {
+    background-color: #EAF1F8;
+}
+
+/* Forms */
+input, textarea {
+    padding: 10px;
+    border: 1px solid #AAB8C8;
+    border-radius: 5px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+input[type="submit"] {
+    background-color: #142B49;
+    color: white;
+    cursor: pointer;
+    width: auto;
+    padding: 12px 25px;
+}
+
+input[type="submit"]:hover {
+    background-color: #31577F;
+}
+
+/* Video and map */
+iframe {
+    max-width: 100%;
+}
+
+/* Footer */
+footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 15px;
+    }
+}
+/* Navigation */
+nav {
+    background-color: #171717;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    text-align: center;
+}
